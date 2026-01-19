@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    background-color: #f2f4f7;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hr {
+    display: flex;
+    justify-content: baseline;
+    width: 100%;
+
+}
+
+input {
+    border: 1px solid #dddfe2;
+    font-size: 17px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 17px;
+    padding: 14px 16px;
+    margin: 8px 0;
+
+
+}
+
+hr {
+    width: 45%;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 25rem;
+    height: 25rem;
+    padding: 16px;
+    align-items: center;
+    border: 1px solid #dddfe2;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px #0000001a, 0 8px 16px #0000001a;
+
+}
+
+.facebook {
+    position: absolute;
+    top: -75px;
+    left: 50px;
+}
+
+main {
+    position: relative;
+}
+
+h1 {
+    font-size: 18px;
+    font-weight: normal;
+    padding: 7px 0;
+}
+
+.login {
+    background-color: #1877f2;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.line {
+    border-bottom: 1px solid #dddfe2;
+    width: 45%;
+
+}
+
+.Forget {
+    color: #1877f2;
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+.Forget:hover {
+    text-decoration: underline;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    line-height: 48px;
+    padding: 0 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #42b72a;
+    margin: 20px 0;
+}
